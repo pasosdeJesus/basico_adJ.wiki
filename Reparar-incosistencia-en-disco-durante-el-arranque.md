@@ -1,5 +1,5 @@
-Si al arrancar su sistemas, seguramente después de un mal apagado, ve un mensaje como:
-![https://github.com/pasosdeJesus/basico_adJ/raw/master/img/incosistencia-disco.png]
+Si al arrancar su sistema, seguramente después de un mal apagado, ve un mensaje como:
+![](https://github.com/pasosdeJesus/basico_adJ/raw/master/img/incosistencia-disco.png)
 
 El disco quedó en un estado inscosisten que requiere reparación manual.
 
