@@ -13,3 +13,7 @@ Si al arrancar su sistema, seguramente después de un mal apagado, ve un mensaje
   reboot
   ```
 4. Después del reinicio, debería poder ingresar normalmente.  Esta es la situacíon más típica. Sin embargo en un el poco usual caso que el procedimiento anterior no logre reparar todo, dejará los fragmentos de los archivos que no logre reparar en el directorio `lost+found` de la subpartición donde estaba.
+
+-----
+
+Agradecimiento por foto de dominio público a Elizabeth Florez
